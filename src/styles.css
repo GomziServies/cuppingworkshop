@@ -407,12 +407,13 @@ h2 em {
 .hero-stats b {
   font-family: var(--font-display);
   font-size: 2.2rem;
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: -0.03em;
 }
 .hero-stats span {
   font-size: 0.82rem;
   color: var(--muted);
+  font-weight: 600;
 }
 
 /* Collage */
@@ -1792,12 +1793,20 @@ h2 em {
   }
   .hero-stats li {
     padding: 0 16px;
+    align-items: center;
+    text-align: center;
+  }
+  .hero-stats {
+    justify-content: center;
   }
   .hero-stats b {
     font-size: 1.8rem;
   }
   .collage {
     margin-top: 6px;
+  }
+  .col-main {
+    margin-inline: auto;
   }
   .gc-1 {
     padding: 10px 13px;

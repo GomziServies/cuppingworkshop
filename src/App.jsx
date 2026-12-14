@@ -302,7 +302,7 @@ export default function App() {
               <div>
                 <span className="label">The cupping techniques</span>
                 <h2>
-                  Four techniques. <em>Explore the differences.</em>
+                  Four Techniques. <em>Explore the differences.</em>
                 </h2>
               </div>
               <p>Learn how dry, wet, bamboo and needle cupping differ, with faculty-led demonstrations and guided dry-cupping practice.</p>
@@ -504,9 +504,9 @@ export default function App() {
         <section className="section wrap certificate-section" id="certificate" aria-labelledby="certificate-title">
           <div className="certificate-copy" data-reveal>
             <span className="label">FGIIT certification</span>
-            <h2 id="certificate-title">A closer look at <em>our certificates.</em></h2>
+            <h2 id="certificate-title">A closer look at <em>our Certificates.</em></h2>
             <p>A glimpse of FGIIT graduates and the certificates they have earned.</p>
-            <p className="certificate-note">Your 1-day Cupping &amp; Recovery workshop includes an FGIIT Certificate of Participation.</p>
+            <p className="certificate-note">Your 1-day Cupping Therapy &amp; Recovery workshop includes an FGIIT Certificate of Participation.</p>
           </div>
           <CertificateCarousel photos={[
             { src: './certificate-graduate-1-original.jpg', alt: 'An FGIIT graduate holding two framed certificates in a gym', width: 1500, height: 1500 },

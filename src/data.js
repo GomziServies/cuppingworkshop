@@ -32,7 +32,7 @@ export const WORKSHOP = {
 export const FACULTY = {
   name: 'Dr. Khemiyann R. Dalia',
   role: 'Faculty, FGIIT Academy',
-  bio: 'Learn cupping and recovery stretching with Dr. Khemiyann through demonstrations, guided practice and time for your questions. Small groups keep the day focused on learning together.',
+  bio: 'Learn cupping therapy and recovery stretching with Dr. Khemiyann through demonstrations, guided practice and time for your questions. Small groups keep the day focused on learning together.',
   photo: './workshop/dr-khemiyann-dalia.webp',
   photoAlt: 'Dr. Khemiyann R. Dalia wearing glasses and a blue checked shirt, with arms crossed',
   photoPos: '50% 50%',
@@ -58,28 +58,28 @@ export const PROBLEMS = [
 export const CUPS = [
   {
     id: 'dry',
-    name: 'Dry cupping',
+    name: 'Dry Cupping Therapy',
     line: 'Placed, held, released.',
-    text: 'Cups are set on the skin and left static for a few minutes. The foundation of everything else you will learn.',
+    text: 'Cups are set on the skin and left static for a few minutes to create suction. Learn the dry cupping method, the foundation of everything else you will learn.',
     zones: ['Upper back', 'Shoulders'],
   },
   {
     id: 'wet',
-    name: 'Wet cupping',
+    name: 'Wet Cupping Therapy',
     line: 'A distinct cupping technique.',
-    text: 'A faculty-led introduction to how wet cupping differs from dry cupping, with a focus on hygiene, safety and professional scope.',
+    text: 'A faculty-led introduction to wet cupping therapy and its benefits, how it differs from dry cupping, with a focus on hygiene, safety and professional scope.',
     zones: ['Technique overview', 'Hygiene & safety'],
   },
   {
     id: 'bamboo',
-    name: 'Bamboo cupping',
+    name: 'Bamboo Cupping Therapy',
     line: 'Traditional material. Different feel.',
-    text: 'Explore bamboo cups as a traditional cupping tool and understand how their material and handling differ from glass and silicone.',
+    text: 'Explore bamboo cupping therapy as a traditional cupping technique and understand how their material and handling differ from glass and silicone.',
     zones: ['Traditional cups', 'Tools & handling'],
   },
   {
     id: 'needle',
-    name: 'Needle cupping',
+    name: 'Needle Cupping Therapy',
     line: 'Understand the specialist approach.',
     text: 'An introduction to cupping used alongside acupuncture, including how it differs from other techniques and where specialist training is needed.',
     zones: ['Technique overview', 'Professional scope'],
@@ -96,10 +96,10 @@ export const OUTCOMES = [
 ];
 
 export const AUDIENCE = [
-  { t: 'Personal trainers', d: 'Add a paid recovery service to your packages.' },
-  { t: 'Gym coaches', d: 'Help members bounce back between sessions.' },
-  { t: 'Physio students', d: 'Practical, hands-on skills your syllabus skips.' },
-  { t: 'Athletes', d: 'Recover faster and understand what your body needs.' },
+  { t: 'Personal trainers', d: 'Add a paid cupping therapy and recovery stretching service to your packages.' },
+  { t: 'Gym coaches', d: 'Help members bounce back between sessions with muscle recovery techniques.' },
+  { t: 'Physio students', d: 'Practical, hands-on cupping therapy skills your syllabus skips.' },
+  { t: 'Athletes', d: 'Recover faster and understand what your body needs through recovery stretching.' },
 ];
 
 // start / end in 24h "HH:MM" — drives the day dial
