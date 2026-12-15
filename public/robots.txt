@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fggroup.in/workshops/cuppingworkshop/sitemap.xml
+Sitemap: https://cuppingtherapy.fggroup.in/sitemap.xml
