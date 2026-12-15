@@ -5,7 +5,7 @@
 
 export const SITE = {
   brand: 'FGIIT Fitness Academy',
-  whatsapp: '', // TODO: WhatsApp number with country code, digits only, e.g. '9198XXXXXXXX'
+  whatsapp: '918866842520',
   phone: '', // TODO: shown in the footer, e.g. '+91 98XXX XXXXX'
   address: 'M-11 & M-12, 2nd Floor, Safal Square, Opp. Prime Shoppers, Vesu, Rundh, Surat, Gujarat – 395007',
   shortAddress: 'Safal Square, Vesu, Surat',
