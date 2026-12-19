@@ -4,7 +4,6 @@ import { getUpcomingBatches } from './workshop-dates.js';
 import { useReveal, useOffer, seatLine, formatINR, formatDate, waLink, pad, Faq, Logo, Icon, MobileBar, TopBar, bookable } from './shared.jsx';
 import RegisterModal from './RegisterModal.jsx';
 import SiteFooter from './SiteFooter.jsx';
-import CertificateCarousel from './CertificateCarousel.jsx';
 import WorkshopGallery from './WorkshopGallery.jsx';
 
 /* CUPPING — "wellness retreat".
@@ -421,41 +420,6 @@ export default function App() {
           </ol>
         </section>
 
-        {/* FACULTY */}
-        <section className="section wrap faculty-sec" id="faculty">
-          <div className={'faculty' + (!FACULTY.photo ? ' faculty-team' : '')} data-reveal data-spot>
-            <div className="faculty-photo">
-              {FACULTY.photo ? (
-                <img src={FACULTY.photo} alt={FACULTY.photoAlt || FACULTY.name} style={{ objectPosition: FACULTY.photoPos }} loading="lazy" />
-              ) : (
-                <Icon name="users" size={64} />
-              )}
-            </div>
-            <div className="faculty-copy">
-              <span className="label">Learn with our faculty</span>
-              <h2>
-                Guided by faculty. <em>Practised together.</em>
-              </h2>
-              <p className="faculty-name">
-                <b>{FACULTY.name}</b> · {FACULTY.role}
-              </p>
-              <p className="faculty-bio">{FACULTY.bio}</p>
-            </div>
-          </div>
-          {TESTIMONIALS.length > 0 && (
-            <div className="quotes">
-              {TESTIMONIALS.map((t, i) => (
-                <figure className="quote" key={i} data-reveal style={{ '--d': i }}>
-                  <blockquote>“{t.quote}”</blockquote>
-                  <figcaption>
-                    <b>{t.name}</b> · {t.role}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          )}
-        </section>
-
         {GALLERY.length > 0 && (
           <section className="section gallery-sec" id="gallery">
             <div className="wrap">
@@ -500,18 +464,59 @@ export default function App() {
           </div>
         </section>
 
+        {/* FACULTY */}
+        <section className="section wrap faculty-sec" id="faculty">
+          <div className={'faculty' + (!FACULTY.photo ? ' faculty-team' : '')} data-reveal data-spot>
+            <div className="faculty-photo">
+              {FACULTY.photo ? (
+                <img src={FACULTY.photo} alt={FACULTY.photoAlt || FACULTY.name} style={{ objectPosition: FACULTY.photoPos }} loading="lazy" />
+              ) : (
+                <Icon name="users" size={64} />
+              )}
+            </div>
+            <div className="faculty-copy">
+              <span className="label">Learn with our faculty</span>
+              <h2>
+                Guided by faculty. <em>Practised together.</em>
+              </h2>
+              <p className="faculty-name">
+                <b>{FACULTY.name}</b> · {FACULTY.role}
+              </p>
+              <p className="faculty-bio">{FACULTY.bio}</p>
+            </div>
+          </div>
+          {TESTIMONIALS.length > 0 && (
+            <div className="quotes">
+              {TESTIMONIALS.map((t, i) => (
+                <figure className="quote" key={i} data-reveal style={{ '--d': i }}>
+                  <blockquote>“{t.quote}”</blockquote>
+                  <figcaption>
+                    <b>{t.name}</b> · {t.role}
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
+        </section>
+
         {/* CERTIFICATE */}
         <section className="section wrap certificate-section" id="certificate" aria-labelledby="certificate-title">
           <div className="certificate-copy" data-reveal>
             <span className="label">FGIIT certification</span>
             <h2 id="certificate-title">A closer look at <em>our Certificates.</em></h2>
-            <p>A glimpse of FGIIT graduates and the certificates they have earned.</p>
+            <p>A closer look at a sample FGIIT Cupping Therapy &amp; Recovery Stretching Workshop Certificate of Participation.</p>
             <p className="certificate-note">Your 1-day Cupping Therapy &amp; Recovery workshop includes an FGIIT Certificate of Participation.</p>
           </div>
-          <CertificateCarousel photos={[
-            { src: './certificate-graduate-1-original.jpg', alt: 'An FGIIT graduate holding two framed certificates in a gym', width: 1500, height: 1500 },
-            { src: './certificate-graduate-2.png', alt: 'An FGIIT graduate holding Group Instructor Masterclass certificates', width: 1261, height: 1247 },
-          ]} />
+          <figure className="certificate-preview" data-reveal style={{ '--d': 1 }}>
+            <img
+              src="./cupping-workshop-certificate.jpg"
+              alt="Sample FGIIT Cupping Therapy & Recovery Stretching Workshop Certificate of Participation presented to Yash Parekh"
+              width="3508"
+              height="2480"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
         </section>
 
         {/* PRICE */}

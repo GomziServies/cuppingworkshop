@@ -149,6 +149,8 @@ h2 em {
 }
 .certificate-preview {
   width: 100%;
+  max-width: 560px;
+  justify-self: center;
   margin: 0;
   padding: 12px;
   border: 1px solid var(--line);
@@ -158,6 +160,10 @@ h2 em {
 }
 .certificate-preview a,
 .certificate-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
   border-radius: 8px;
 }
 .certificate-preview a:focus-visible {
