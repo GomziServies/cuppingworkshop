@@ -5,6 +5,7 @@ import { useReveal, useOffer, seatLine, formatINR, formatDate, waLink, pad, Faq,
 import RegisterModal from './RegisterModal.jsx';
 import SiteFooter from './SiteFooter.jsx';
 import WorkshopGallery from './WorkshopGallery.jsx';
+import BookSlotPopup from './BookSlotPopup.jsx';
 
 /* CUPPING — "wellness retreat".
    Light, airy and premium, in the same calm family as the Nutrition and Peptide pages but its own look:
@@ -670,6 +671,14 @@ export default function App() {
 
       <MobileBar offer={offer} onRegister={register} />
       <RegisterModal open={open} onClose={close} offer={offer} initialPackage={pkg} initialBatch={initialBatch} />
+      <BookSlotPopup
+        offer={offer}
+        onBook={register}
+        paused={open}
+        image="./poster.jpeg"
+        imageAlt="Practitioner placing cupping cups on an athlete's back"
+        imagePosition="50% 40%"
+      />
     </>
   );
 }
