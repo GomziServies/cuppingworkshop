@@ -6,6 +6,7 @@ import RegisterModal from './RegisterModal.jsx';
 import SiteFooter from './SiteFooter.jsx';
 import WorkshopGallery from './WorkshopGallery.jsx';
 import BookSlotPopup from './BookSlotPopup.jsx';
+import MaintenanceWindow from './MaintenanceWindow.jsx';
 
 /* CUPPING — "wellness retreat".
    Light, airy and premium, in the same calm family as the Nutrition and Peptide pages but its own look:
@@ -204,7 +205,7 @@ export default function App() {
               </p>
               <div className="cta-row" data-reveal style={{ '--d': 3 }}>
                 <button className="btn" onClick={register}>
-                  {cta} · {formatINR(offer.price)} <Icon name="arrow" />
+                  {cta}{offer.batch ? ` · ${formatINR(offer.price)}` : ''} <Icon name="arrow" />
                 </button>
                 <a className="btn btn-soft" href={waLink()} target="_blank" rel="noreferrer">
                   <Icon name="chat" /> Ask on WhatsApp
@@ -654,7 +655,7 @@ export default function App() {
                 </h2>
                 <div className="cta-row">
                   <button className="btn" onClick={register}>
-                    {cta} · {formatINR(offer.price)} <Icon name="arrow" />
+                    {cta}{offer.batch ? ` · ${formatINR(offer.price)}` : ''} <Icon name="arrow" />
                   </button>
                   <a className="btn btn-soft" href={waLink()} target="_blank" rel="noreferrer">
                     <Icon name="chat" /> Ask on WhatsApp
@@ -674,10 +675,15 @@ export default function App() {
       <BookSlotPopup
         offer={offer}
         onBook={register}
-        paused={open}
+        paused={open || Boolean(offer.error)}
         image="./poster.jpeg"
         imageAlt="Practitioner placing cupping cups on an athlete's back"
         imagePosition="50% 40%"
+      />
+      <MaintenanceWindow
+        error={offer.error}
+        onRetry={offer.refreshCatalog}
+        retrying={offer.retrying}
       />
     </>
   );

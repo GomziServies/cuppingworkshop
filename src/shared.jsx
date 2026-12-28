@@ -62,7 +62,7 @@ function useNow(interval = 1000) {
  */
 export function useOffer() {
   const now = useNow();
-  const { catalog, loading, error, refresh } = useWorkshopCatalog();
+  const { catalog, loading, retrying, error, refresh } = useWorkshopCatalog();
   const upcoming = getUpcomingBatches(catalog?.workshops?.[WORKSHOP.slug], now);
   const batch = upcoming[0] || null;
   const ebEnd = batch ? new Date(earlyBirdEnd(batch.date, WORKSHOP.earlyBirdDays)) : null;
@@ -73,6 +73,7 @@ export function useOffer() {
   return {
     catalog,
     loading,
+    retrying,
     error,
     refreshCatalog: refresh,
     dateLabel: loading ? 'Loading dates…' : batch ? formatDate(batch.date) : error ? 'Dates unavailable' : 'New dates coming soon',
@@ -209,7 +210,7 @@ export function MobileBar({ offer, onRegister }) {
     <div className="mbar" role="region" aria-label="Quick register">
       <button className="mbar-cta" onClick={onRegister}>
         <span>{!offer.batch ? 'Check dates' : offer.soldOut ? 'Join waitlist' : 'Register now'}</span>
-        <strong>{formatINR(offer.price)}</strong>
+        {offer.batch && <strong>{formatINR(offer.price)}</strong>}
       </button>
       <a className="mbar-wa" href={waLink()} target="_blank" rel="noreferrer" aria-label="Ask on WhatsApp">
         <Icon name="chat" size={22} />
