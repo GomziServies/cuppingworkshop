@@ -434,9 +434,24 @@ export default function RegisterModal({ open, onClose, offer, initialPackage = '
   );
   const aria = (k) => ({ 'aria-invalid': errors[k] ? 'true' : 'false', 'aria-describedby': errors[k] ? `err-${k}` : undefined });
 
+  const effectiveBatch = form.batch || offer.batch?.id || '';
   const packages = [
-    { id: 'single', name: WORKSHOP.short, note: '1-day workshop' },
-    ...COMBOS.map((c) => ({ id: c.id, name: c.name, note: c.includes })),
+    {
+      id: 'single',
+      name: WORKSHOP.short,
+      note: '1-day workshop',
+      was: WORKSHOP.price,
+      loadingPrice: !effectiveBatch && offer.loading,
+      ...quote('single', effectiveBatch, form.seats, now),
+    },
+    ...COMBOS.map((c) => ({
+      id: c.id,
+      name: c.name,
+      note: c.includes,
+      was: c.was,
+      loadingPrice: false,
+      ...quote(c.id, effectiveBatch, form.seats, now),
+    })),
   ];
   const pickDate = (slug) => (val) => {
     update(slug === WORKSHOP.slug ? { batch: val } : { dates: { ...form.dates, [slug]: val } });
@@ -535,6 +550,17 @@ export default function RegisterModal({ open, onClose, offer, initialPackage = '
                     <input type="radio" name="pkg" value={p.id} checked={form.pkg === p.id} onChange={() => update({ pkg: p.id })} />
                     <span className="rf-pkg-name">{p.name}</span>
                     <span className="rf-pkg-note">{p.note}</span>
+                    <span className="rf-pkg-price">
+                      {p.loadingPrice ? (
+                        <span className="rf-pkg-unit">Loading price…</span>
+                      ) : (
+                        <>
+                          <strong>{formatINR(p.unit)}</strong>
+                          {p.was > p.unit && <s>{formatINR(p.was)}</s>}
+                          <span className="rf-pkg-unit">/ seat</span>
+                        </>
+                      )}
+                    </span>
                   </label>
                 ))}
               </div>
