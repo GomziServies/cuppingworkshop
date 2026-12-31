@@ -155,7 +155,7 @@ export default function App() {
     ['calendar', 'Date', offer.batch ? formatDate(offer.batch.date, { weekday: 'short', day: 'numeric', month: 'short' }) : offer.dateLabel],
     ['clock', 'Time', WORKSHOP.timeLabel],
     ['spark', 'Duration', `${WORKSHOP.hours} hrs · hands-on`],
-    ['pin', 'Venue', SITE.address],
+    ['pin', 'Mode', SITE.address],
   ];
 
   return (
@@ -582,7 +582,7 @@ export default function App() {
                   <Logo size={30} />
                   <span>
                     <b>{WORKSHOP.short}</b>
-                    <small>{offer.dateLabel} · Surat</small>
+                    <small>{offer.dateLabel} · Live Online</small>
                   </span>
                 </div>
                 <div className="t-price">

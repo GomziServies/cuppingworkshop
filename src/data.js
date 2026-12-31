@@ -7,9 +7,9 @@ export const SITE = {
   brand: 'FGIIT Fitness Academy',
   whatsapp: '918866842520',
   phone: '', // TODO: shown in the footer, e.g. '+91 98XXX XXXXX'
-  address: 'M-11 & M-12, 2nd Floor, Safal Square, Opp. Prime Shoppers, Vesu, Rundh, Surat, Gujarat – 395007',
-  shortAddress: 'Safal Square, Vesu, Surat',
-  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=M-11+%26+M-12%2C+2nd+Floor%2C+Safal+Square%2C+Opp.+Prime+Shoppers%2C+Vesu%2C+Rundh%2C+Surat%2C+Gujarat+395007',
+  address: 'Live Online',
+  shortAddress: 'Live Online',
+  mapsUrl: '',
   // Bookings and payments go through the FG API (Razorpay: Gomzi Consulting). Orders show in Gomzi admin > FGIIT > All Order.
   api: 'https://api.fggroup.in/public/v1/fgiit-workshop',
   links: { terms: '#', privacy: '#', refund: '#' }, // TODO: Razorpay needs these pages live
@@ -141,6 +141,6 @@ export const FAQS = [
   { q: 'What certificate will I get?', a: 'An FGIIT Certificate of Participation with a unique ID you can verify.' },
   { q: 'Can I pay in parts or as a group?', a: 'Coming as 3 or more? Choose the number of seats when you book and each seat gets 10% off automatically. One payment covers everyone.' },
   { q: 'Can I get a refund?', a: 'No. Workshop fees are non-refundable once your seat is booked.' },
-  { q: 'Where is the venue? Is there parking?', a: 'M-11 & M-12, 2nd Floor, Safal Square, Opp. Prime Shoppers, Vesu, Rundh, Surat, Gujarat – 395007. Map and parking details are sent with your ticket.' },
+  { q: 'Where is the workshop held?', a: 'This is a Live Online workshop. Your joining link and session details are sent with your ticket.' },
   { q: 'Who do I contact for questions?', a: 'Tap the WhatsApp button anywhere on this page and our team will reply.' },
 ];
