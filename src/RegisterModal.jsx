@@ -556,7 +556,6 @@ export default function RegisterModal({ open, onClose, offer, initialPackage = '
                       ) : (
                         <>
                           <strong>{formatINR(p.unit)}</strong>
-                          {p.was > p.unit && <s>{formatINR(p.was)}</s>}
                           <span className="rf-pkg-unit">/ seat</span>
                         </>
                       )}

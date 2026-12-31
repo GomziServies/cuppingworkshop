@@ -241,7 +241,6 @@ export default function App() {
                 <div className="glass-chip gc-1">
                   <small>Early bird</small>
                   <b>{formatINR(offer.price)}</b>
-                  <s>{formatINR(offer.full)}</s>
                 </div>
               )}
             </div>
@@ -414,8 +413,8 @@ export default function App() {
                   <span className="tl-kind">
                     {KIND_LABEL[x.kind]} · {hrs(x)} hr
                   </span>
-                  <h3>{x.title}</h3>
-                  <p>{x.note}</p>
+                  {x.title && <h3>{x.title}</h3>}
+                  {x.note && <p>{x.note}</p>}
                 </div>
               </li>
             ))}
@@ -562,7 +561,7 @@ export default function App() {
                       <small>{c.includes}</small>
                     </span>
                     <span className="deal-price">
-                      {formatINR(c.price)} <s>{formatINR(c.was)}</s>
+                      {formatINR(c.price)}
                     </span>
                   </div>
                 ))}
@@ -587,7 +586,6 @@ export default function App() {
                 </div>
                 <div className="t-price">
                   <b>{formatINR(offer.price)}</b>
-                  {offer.early && <s>{formatINR(offer.full)}</s>}
                 </div>
                 {offer.early ? (
                   <div className="t-clock">

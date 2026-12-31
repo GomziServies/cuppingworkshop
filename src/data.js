@@ -20,7 +20,7 @@ export const WORKSHOP = {
   name: 'Cupping Therapy & Recovery Stretching',
   short: 'Cupping & Recovery',
   price: 1000,
-  earlyBirdOff: 301, // early bird = ₹699
+  earlyBirdOff: 551, // early bird = ₹449
   earlyBirdDays: 10, // early bird closes this many days before the batch
   hours: 8,
   format: '1-day workshop',
@@ -106,7 +106,7 @@ export const AUDIENCE = [
 export const SCHEDULE = [
   { start: '09:30', end: '10:30', title: 'Recovery science & cupping theory', note: 'Muscle fatigue, DOMS, fascia, and how cupping fits in.', kind: 'theory' },
   { start: '10:30', end: '13:00', title: 'Cupping demo & partner practical', note: 'An overview of the cupping techniques, followed by supervised dry-cupping partner practice.', kind: 'practical' },
-  { start: '13:00', end: '14:00', title: 'Lunch together', note: 'Lunch is provided and included in your fee. Take a break and get to know your fellow participants.', kind: 'break' },
+  { start: '13:00', end: '14:00', title: '', note: '', kind: 'break' },
   { start: '14:00', end: '16:00', title: 'Stretching & foam rolling practical', note: 'Static, dynamic and PNF stretching, plus foam rolling.', kind: 'practical' },
   { start: '16:00', end: '17:00', title: 'Build a full client session, in pairs', note: 'Put it together into a 20–30 minute recovery protocol.', kind: 'practical' },
   { start: '17:00', end: '17:30', title: 'Q&A and certificates', note: 'Your questions answered, and your certificate in hand.', kind: 'theory' },
