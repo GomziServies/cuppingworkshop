@@ -19,8 +19,8 @@ export const WORKSHOP = {
   slug: 'cupping',
   name: 'Cupping Therapy & Recovery Stretching',
   short: 'Cupping & Recovery',
-  price: 449,
-  earlyBirdOff: 0,
+  price: 1000,
+  earlyBirdOff: 551, // early bird = ₹449
   earlyBirdDays: 10, // early bird closes this many days before the batch
   hours: 8,
   format: '1-day workshop',
