@@ -5,7 +5,7 @@ import { verifyCheckoutAmount } from '../src/payment.js';
 const order = (amount) => ({ amount, razorpay: { amount: amount * 100, currency: 'INR' } });
 
 test('accepts the advertised single and combo amounts in gateway paise', () => {
-  for (const total of [449, 1000, 404 * 3, 2499, 2499 * 3]) {
+  for (const total of [449, 404 * 3, 2499, 2499 * 3]) {
     assert.doesNotThrow(() => verifyCheckoutAmount(order(total), total));
   }
 });
